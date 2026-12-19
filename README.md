@@ -4,7 +4,6 @@
   <a href="./Curriculo-Lucas-Werneck.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-f06a00?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Currículo em PDF"></a>
   <a href="https://linkedin.com/in/lucas-werneck-713682363/"><img src="https://img.shields.io/badge/LinkedIn-18181f?style=for-the-badge&logo=linkedin&logoColor=f06a00" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/_.werneck/"><img src="https://img.shields.io/badge/Instagram-18181f?style=for-the-badge&logo=instagram&logoColor=f06a00" alt="Instagram"></a>
-  <a href="mailto:lucas.wern3ck@gmail.com"><img src="https://img.shields.io/badge/E--mail-18181f?style=for-the-badge&logo=gmail&logoColor=f06a00" alt="E-mail"></a>
   <a href="https://github.com/wern3ck?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-18181f?style=for-the-badge&logo=github&logoColor=f06a00" alt="Repositórios"></a>
 </div>
 
