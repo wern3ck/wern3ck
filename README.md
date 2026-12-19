@@ -22,7 +22,8 @@
   &nbsp;&nbsp;
   <a href="https://github.com/wern3ck/Quiz-GO"><img src="profile/repo-quizgo.svg" width="48%" alt="Quiz-GO — quiz de tecnologia em Go"></a>
 </p>
-<img src="profile/title-formacao.svg" width="100%" alt="03 — Formação e certificações">🎓 Formação Acadêmica
+<img src="profile/title-formacao.svg" width="100%" alt="03 — Formação e certificações">
+
 
 **Ciência da Computação — UniCEUB**  
 `2025 – 2028 · Em andamento`
