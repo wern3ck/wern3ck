@@ -24,57 +24,7 @@
 </p>
 <img src="profile/title-formacao.svg" width="100%" alt="03 — Formação e certificações">
 
-
-**Ciência da Computação — UniCEUB**  
-`2025 – 2028 · Em andamento`
-
-Graduação voltada à formação em computação, com estudos em programação, resolução de problemas, estruturas de dados e fundamentos da tecnologia.
-
-**Ensino Médio — Colégio Ideal**  
-`2022 – 2024 · Concluído`
-
----
-
-## 📚 Cursos e Certificações
-
-**Introdução ao Go — Rocketseat**  
-`Abril de 2026`
-
-Estudo dos fundamentos da linguagem Go, incluindo configuração de projetos com `go.mod`, tipos de dados, variáveis, constantes e estruturas de controle. Desenvolvimento de conhecimentos sobre structs, funções e métodos, aplicando conceitos de organização e boas práticas de programação.
-
-**Redes de Computadores — IFRS**  
-`Setembro de 2025`
-
-Estudo de arquiteturas e topologias de redes, protocolos de comunicação e transmissão de dados. Conhecimentos sobre configuração de equipamentos de rede e fundamentos de gerenciamento de infraestruturas de comunicação.
-
-**Inteligência Artificial e Machine Learning — Udemy**  
-`Agosto de 2025`
-
-Estudo de algoritmos de busca, métodos de otimização, lógica difusa e sistemas especialistas. Introdução aos fundamentos de Machine Learning, explorando também     redes neurais artificiais, Deep Learning e algoritmos de navegação e localização.
-
-**Design Thinking — SEBRAE**  
-`Agosto de 2025`
-
-Estudo da abordagem Design Thinking e suas etapas, desde a exploração e compreensão de problemas até a elaboração e implementação de soluções, com foco na resolução de desafios de forma estruturada.
-
-**Assistente de Projetos Ágeis de Sistemas — UniCEUB**  
-`Dezembro de 2026 · Certificação intermediária · 300 horas`
-
-Qualificação do curso de Ciência da Computação, com as disciplinas de Introdução à Computação, Engenharia de Software, Engenharia de Requisitos, Metodologia de Desenvolvimento de Sistemas e Análise e Projetos de Sistemas.
-
----
-
-## 🏛️ Capacitações — Escola Nacional de Administração Pública (ENAP)
-
-**SEI! USAR 4.0**  
-`Carga horária: 25 horas · Nota: 90/100`
-
-Capacitação na utilização do Sistema Eletrônico de Informações (SEI), contemplando criação e gerenciamento de processos e documentos, utilização de blocos, recuperação de informações e funcionalidades de acesso para usuários externos.
-
-**Ágil no Contexto do Serviço Público**  
-`Carga horária: 15 horas · Nota: 100/100`
-
-Estudo do movimento ágil e de seus princípios, com foco nas possibilidades de aplicação na administração pública. Abordagem dos desafios de adoção de metodologias ágeis e das oportunidades de modernização dos processos de trabalho no setor público.
+<img src="profile/formacao-painel.svg" width="100%" alt="Formação: Ciência da Computação no UniCEUB (2025 a 2028) e Ensino Médio no Colégio Ideal (2022 a 2024). Certificação: Assistente de Projetos Ágeis de Sistemas, UniCEUB, 300 horas. Cursos: Go (Rocketseat), Redes (IFRS), IA e Machine Learning (Udemy), Design Thinking (SEBRAE). ENAP: SEI! USAR 4.0, nota 90; Ágil no Contexto do Serviço Público, nota 100.">
 
 <img src="profile/title-stack.svg" width="100%" alt="04 — Tecnologias e ferramentas"><div align="center">
   <img src="https://skillicons.dev/icons?i=py,js,c,cpp,go,html,css&theme=dark&perline=7" height="46" alt="Python, JavaScript, C, C++, Go, HTML e CSS">
