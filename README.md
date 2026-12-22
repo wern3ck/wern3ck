@@ -57,6 +57,11 @@ Estudo de algoritmos de busca, métodos de otimização, lógica difusa e sistem
 
 Estudo da abordagem Design Thinking e suas etapas, desde a exploração e compreensão de problemas até a elaboração e implementação de soluções, com foco na resolução de desafios de forma estruturada.
 
+**Assistente de Projetos Ágeis de Sistemas — UniCEUB**  
+`Dezembro de 2026 · Certificação intermediária · 300 horas`
+
+Qualificação do curso de Ciência da Computação, com as disciplinas de Introdução à Computação, Engenharia de Software, Engenharia de Requisitos, Metodologia de Desenvolvimento de Sistemas e Análise e Projetos de Sistemas.
+
 ---
 
 ## 🏛️ Capacitações — Escola Nacional de Administração Pública (ENAP)
