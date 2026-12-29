@@ -44,7 +44,7 @@
 <img src="profile/title-contato.svg" width="100%" alt="06 — Contato"><div align="center">
   <a href="https://mail.google.com/mail/u/0/?to=lucas.wern3ck%40gmail.com&tf=cm"><img src="profile/footer.svg" width="100%" alt="Vamos construir algo? Aberto a estágios, projetos e conversas sobre tecnologia."></a>
   <br><br>
-  <a href="https://linkedin.com/in/lucas-werneck-713682363/"><img src="https://img.shields.io/badge/LinkedIn-18181f?style=for-the-badge&logo=linkedin&logoColor=f06a00" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/_.werneck/"><img src="https://img.shields.io/badge/Instagram-18181f?style=for-the-badge&logo=instagram&logoColor=f06a00" alt="Instagram"></a>
-  <a href="https://github.com/wern3ck?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-18181f?style=for-the-badge&logo=github&logoColor=f06a00" alt="Repositórios"></a>
+    <a href="https://linkedin.com/in/lucas-werneck-713682363/"><img src="https://img.shields.io/badge/LinkedIn-18181f?style=for-the-  badge&logo=linkedin&logoColor=f06a00" alt="LinkedIn"></a>
+    <a href="https://www.instagram.com/_.werneck/"><img src="https://img.shields.io/badge/Instagram-18181f?style=for-the-badge&logo=instagram&logoColor=f06a00" alt="Instagram"></a>
+    <a href="https://github.com/wern3ck?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-18181f?style=for-the-badge&logo=github&logoColor=f06a00" alt="Repositórios"></a>
 </div>
