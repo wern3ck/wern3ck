@@ -37,8 +37,6 @@
 
 
 <img src="profile/title-atividade.svg" width="100%" alt="05 — Atividade no GitHub"><p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=wern3ck&show_icons=true&include_all_commits=true&hide_border=true&bg_color=15161B&title_color=F06A00&icon_color=F06A00&text_color=F4F2EF&rank_icon=github" alt="Estatísticas do GitHub de Lucas Werneck">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wern3ck&layout=compact&hide_border=true&bg_color=15161B&title_color=F06A00&text_color=F4F2EF" alt="Linguagens mais utilizadas">
 </p><p align="center">
   <!-- O SVG de prévia já vem no pacote; o GitHub Actions o substitui pelo gráfico real. -->
   <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="Gráfico 3D das contribuições no GitHub">
